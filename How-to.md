@@ -51,6 +51,8 @@ This plugin can be downloaded from GitHub's packages repository, which can be fo
 	</pluginRepositories>
 </project>
 ```
+
+#### Package repository authentication
 To make above repository available in your machine, first you have to have permissions to this repository and then you have to specify your GitHub's credentials in `settings.xml` file. You can use GitHub's personal token for this. To generate your personal access token follow the instructions at: [Creating-a-personal-access-token](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token). Since then, you can put below section in `settings.xml` file:
 
 ```xml
@@ -63,6 +65,7 @@ To make above repository available in your machine, first you have to have permi
 </server>
 ```
 
+#### Including plugin into project
 To include this plugin in a project we have to add it to the build
 
 ```xml
